@@ -23,6 +23,12 @@ The first planned demonstration concerns a small ESMFold variant used for protei
 - [Publication roadmap](ROADMAP.md)
 - [Licensing status](LICENSING.md)
 
+## Support the research
+
+L-Wave is independently funded. Contributions help cover compute, hardware and continued research.
+
+[Buy me a coffee](https://buymeacoffee.com/ztripez)
+
 ## Maintainer
 
 Unclouded Labs
