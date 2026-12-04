@@ -57,7 +57,7 @@ A frozen recovery procedure reconstructed an independently trained two-encoder h
 
 The emitted program passed the recorded native comparisons and a detached replay without a tensor runtime. Repeated compilation and recovery reached a stable emitted representation under the tested compiler and instruction grammar.
 
-The public heat source uses the system math library's tanh in place of the vendor kernel recovered in the original experiment. A separate public-source replay with GCC 14.2 and glibc 2.41 matched **6,231 of 6,244 words exactly**; the other 13 differed by at most **1.19 × 10⁻⁷**. This export is not the original bitwise-qualified math-kernel build. [Export replay](evidence/2026-12-04/heat/public-gcc-replay.json)
+The public heat source uses the system math library's tanh in place of the vendor kernel recovered in the original experiment. A separate public-source replay with GCC 14.2 and glibc 2.41 matched **6,231 of 6,244 words exactly**; the other 13 had a maximum absolute difference of **1.19 × 10⁻⁷**. This export is not the original bitwise-qualified math-kernel build. [Export replay](evidence/2026-12-04/heat/public-gcc-replay.json)
 
 The dense learned computation remains a research subject: the full recovered program still contains **67,617 learned positions**. Matching the trained model also does not mean matching the underlying physical equation.
 

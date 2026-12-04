@@ -1,6 +1,6 @@
 # December 4 publication evidence
 
-These records were exported from the accepted December 2–3 research runs.
+This directory contains records from the December 2–3 CLIP and heat research runs, selected earlier research excerpts, and separate checks performed for the 4 December public export.
 Local path prefixes in JSON fields and keys were replaced with placeholder
 labels. Remaining absolute local paths were replaced with `<local-path>`.
 The compact and PCMC receipts omit local compiler host, queue request
@@ -53,6 +53,9 @@ device upload where applicable, and output serialization. See the
   residual magnitude corrections and a 3,638,428-byte patch magnitude
   packet. These builds are separate from the benchmark operand image.
 
+The [public CPU smoke receipt](clip/public-cpu-smoke.json) verifies the
+rebuilt image and one archived 1×2 request through the published CLI.
+
 ## Heat
 
 The exact seed-612131 lift is documented in the
@@ -62,4 +65,18 @@ The exact seed-612131 lift is documented in the
 [round-three qualification](heat/round-3-qualification.json) and
 [isolated verdict](heat/isolated.json). The
 [isolated held tape](heat/isolated-tape.json) makes those archived fields
-available for comparison with the public libm adaptation.
+available for comparison with the public libm adaptation. The
+[public Clang replay](heat/public-clang-replay.json) gives the measured
+word differences for that adaptation.
+
+The [independent GCC replay](heat/public-gcc-replay.json) records the same
+6,231/6,244 exact field-word matches and maximum absolute difference for a
+GCC 14.2/glibc 2.41 build on separate compute. Both public-export checks report
+measured differences and do not claim a bitwise pass.
+
+## Further research records
+
+- [CLIP provenance and compact representations](clip-provenance.md)
+- [Other model evidence excerpts](other-models-provenance.md)
+- [Machine-readable model status](other-models.json)
+- [Research workbench status and report provenance](../../research/workbench.md)

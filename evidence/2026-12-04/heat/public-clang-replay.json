@@ -1,0 +1,117 @@
+{
+  "variant": "public libm-tanh adaptation of seed 612131",
+  "source_sha256": "bc37ccb5c7e4c37a0f67b2c31ce0dc495042532a030b8886cf10f2dedd139a13",
+  "tape_sha256": "60b63454270af6535be74df5e7b23672478270179ef8809f2f016e4791edf6d8",
+  "compiler": "Clang 23.1.5",
+  "glibc": "2.44",
+  "cpu": "AMD Ryzen 9 5900X",
+  "python": "3.14.10",
+  "comparison": "report-only; no approximate gate",
+  "cases": 20,
+  "matched": 6231,
+  "differing": 13,
+  "total": 6244,
+  "max_abs": 1.1920928955078125e-07,
+  "per_case": {
+    "0/0": {
+      "matched": 5,
+      "total": 5,
+      "max_abs": 0.0
+    },
+    "0/1": {
+      "matched": 5,
+      "total": 5,
+      "max_abs": 0.0
+    },
+    "0/2": {
+      "matched": 5,
+      "total": 5,
+      "max_abs": 0.0
+    },
+    "0/3": {
+      "matched": 5,
+      "total": 5,
+      "max_abs": 0.0
+    },
+    "1/0": {
+      "matched": 51,
+      "total": 51,
+      "max_abs": 0.0
+    },
+    "1/1": {
+      "matched": 51,
+      "total": 51,
+      "max_abs": 0.0
+    },
+    "1/2": {
+      "matched": 51,
+      "total": 51,
+      "max_abs": 0.0
+    },
+    "1/3": {
+      "matched": 51,
+      "total": 51,
+      "max_abs": 0.0
+    },
+    "2/0": {
+      "matched": 231,
+      "total": 232,
+      "max_abs": 1.1920928955078125e-07
+    },
+    "2/1": {
+      "matched": 232,
+      "total": 232,
+      "max_abs": 0.0
+    },
+    "2/2": {
+      "matched": 220,
+      "total": 232,
+      "max_abs": 5.960464477539063e-08
+    },
+    "2/3": {
+      "matched": 232,
+      "total": 232,
+      "max_abs": 0.0
+    },
+    "3/0": {
+      "matched": 610,
+      "total": 610,
+      "max_abs": 0.0
+    },
+    "3/1": {
+      "matched": 610,
+      "total": 610,
+      "max_abs": 0.0
+    },
+    "3/2": {
+      "matched": 610,
+      "total": 610,
+      "max_abs": 0.0
+    },
+    "3/3": {
+      "matched": 610,
+      "total": 610,
+      "max_abs": 0.0
+    },
+    "4/0": {
+      "matched": 663,
+      "total": 663,
+      "max_abs": 0.0
+    },
+    "4/1": {
+      "matched": 663,
+      "total": 663,
+      "max_abs": 0.0
+    },
+    "4/2": {
+      "matched": 663,
+      "total": 663,
+      "max_abs": 0.0
+    },
+    "4/3": {
+      "matched": 663,
+      "total": 663,
+      "max_abs": 0.0
+    }
+  }
+}
