@@ -1,0 +1,264 @@
+{"arm": "torch_cpu", "sweep": 0, "event": "loaded"}
+{"arm": "torch_cpu", "case": "timing-130011", "event": "evaluated"}
+{"arm": "torch_cpu", "case": "timing-130012", "event": "evaluated"}
+{"arm": "torch_cpu", "case": "timing-130013", "event": "evaluated"}
+{"arm": "torch_cpu", "case": "raw-186011", "event": "evaluated"}
+{"arm": "torch_cpu", "case": "raw-186012", "event": "evaluated"}
+{"arm": "torch_cpu", "case": "raw-186013", "event": "evaluated"}
+{"arm": "torch_cpu", "case": "dense-1-0", "event": "evaluated"}
+{"arm": "torch_cpu", "case": "dense-1-1", "event": "evaluated"}
+{"arm": "torch_cpu", "case": "dense-1-31", "event": "evaluated"}
+{"arm": "torch_cpu", "case": "dense-1-76", "event": "evaluated"}
+{"arm": "torch_cpu", "case": "dense-2-0", "event": "evaluated"}
+{"arm": "torch_cpu", "case": "dense-2-1", "event": "evaluated"}
+{"arm": "torch_cpu", "case": "dense-2-31", "event": "evaluated"}
+{"arm": "torch_cpu", "case": "dense-2-76", "event": "evaluated"}
+{"arm": "torch_cpu", "case": "dense-4-0", "event": "evaluated"}
+{"arm": "torch_cpu", "case": "dense-4-1", "event": "evaluated"}
+{"arm": "torch_cpu", "case": "dense-4-31", "event": "evaluated"}
+{"arm": "torch_cpu", "case": "dense-4-76", "event": "evaluated"}
+{"arm": "torch_cpu", "case": "timing-130011", "round": 0, "elapsed_ns": 86955871}
+{"arm": "torch_cpu", "case": "timing-130011", "round": 1, "elapsed_ns": 88199632}
+{"arm": "torch_cpu", "case": "timing-130011", "round": 2, "elapsed_ns": 90288510}
+{"arm": "torch_cpu", "case": "timing-130011", "round": 3, "elapsed_ns": 90919697}
+{"arm": "torch_cpu", "case": "timing-130012", "round": 0, "elapsed_ns": 94926691}
+{"arm": "torch_cpu", "case": "timing-130012", "round": 1, "elapsed_ns": 99620644}
+{"arm": "torch_cpu", "case": "timing-130012", "round": 2, "elapsed_ns": 94073704}
+{"arm": "torch_cpu", "case": "timing-130012", "round": 3, "elapsed_ns": 94937742}
+{"arm": "torch_cpu", "case": "timing-130013", "round": 0, "elapsed_ns": 144456590}
+{"arm": "torch_cpu", "case": "timing-130013", "round": 1, "elapsed_ns": 163180698}
+{"arm": "torch_cpu", "case": "timing-130013", "round": 2, "elapsed_ns": 150547595}
+{"arm": "torch_cpu", "case": "timing-130013", "round": 3, "elapsed_ns": 150142871}
+{"arm": "lwave_cpu", "sweep": 0, "event": "loaded"}
+{"arm": "lwave_cpu", "case": "timing-130011", "event": "evaluated"}
+{"arm": "lwave_cpu", "case": "timing-130012", "event": "evaluated"}
+{"arm": "lwave_cpu", "case": "timing-130013", "event": "evaluated"}
+{"arm": "lwave_cpu", "case": "raw-186011", "event": "evaluated"}
+{"arm": "lwave_cpu", "case": "raw-186012", "event": "evaluated"}
+{"arm": "lwave_cpu", "case": "raw-186013", "event": "evaluated"}
+{"arm": "lwave_cpu", "case": "dense-1-0", "event": "evaluated"}
+{"arm": "lwave_cpu", "case": "dense-1-1", "event": "evaluated"}
+{"arm": "lwave_cpu", "case": "dense-1-31", "event": "evaluated"}
+{"arm": "lwave_cpu", "case": "dense-1-76", "event": "evaluated"}
+{"arm": "lwave_cpu", "case": "dense-2-0", "event": "evaluated"}
+{"arm": "lwave_cpu", "case": "dense-2-1", "event": "evaluated"}
+{"arm": "lwave_cpu", "case": "dense-2-31", "event": "evaluated"}
+{"arm": "lwave_cpu", "case": "dense-2-76", "event": "evaluated"}
+{"arm": "lwave_cpu", "case": "dense-4-0", "event": "evaluated"}
+{"arm": "lwave_cpu", "case": "dense-4-1", "event": "evaluated"}
+{"arm": "lwave_cpu", "case": "dense-4-31", "event": "evaluated"}
+{"arm": "lwave_cpu", "case": "dense-4-76", "event": "evaluated"}
+{"arm": "lwave_cpu", "case": "timing-130011", "round": 0, "elapsed_ns": 56947805}
+{"arm": "lwave_cpu", "case": "timing-130011", "round": 1, "elapsed_ns": 53524705}
+{"arm": "lwave_cpu", "case": "timing-130011", "round": 2, "elapsed_ns": 46458722}
+{"arm": "lwave_cpu", "case": "timing-130011", "round": 3, "elapsed_ns": 52683918}
+{"arm": "lwave_cpu", "case": "timing-130012", "round": 0, "elapsed_ns": 74362150}
+{"arm": "lwave_cpu", "case": "timing-130012", "round": 1, "elapsed_ns": 74155377}
+{"arm": "lwave_cpu", "case": "timing-130012", "round": 2, "elapsed_ns": 72086389}
+{"arm": "lwave_cpu", "case": "timing-130012", "round": 3, "elapsed_ns": 74188878}
+{"arm": "lwave_cpu", "case": "timing-130013", "round": 0, "elapsed_ns": 99868266}
+{"arm": "lwave_cpu", "case": "timing-130013", "round": 1, "elapsed_ns": 104115703}
+{"arm": "lwave_cpu", "case": "timing-130013", "round": 2, "elapsed_ns": 103065994}
+{"arm": "lwave_cpu", "case": "timing-130013", "round": 3, "elapsed_ns": 109278828}
+{"arm": "torch_cuda", "sweep": 0, "event": "loaded"}
+{"arm": "torch_cuda", "case": "timing-130011", "event": "evaluated"}
+{"arm": "torch_cuda", "case": "timing-130012", "event": "evaluated"}
+{"arm": "torch_cuda", "case": "timing-130013", "event": "evaluated"}
+{"arm": "torch_cuda", "case": "raw-186011", "event": "evaluated"}
+{"arm": "torch_cuda", "case": "raw-186012", "event": "evaluated"}
+{"arm": "torch_cuda", "case": "raw-186013", "event": "evaluated"}
+{"arm": "torch_cuda", "case": "dense-1-0", "event": "evaluated"}
+{"arm": "torch_cuda", "case": "dense-1-1", "event": "evaluated"}
+{"arm": "torch_cuda", "case": "dense-1-31", "event": "evaluated"}
+{"arm": "torch_cuda", "case": "dense-1-76", "event": "evaluated"}
+{"arm": "torch_cuda", "case": "dense-2-0", "event": "evaluated"}
+{"arm": "torch_cuda", "case": "dense-2-1", "event": "evaluated"}
+{"arm": "torch_cuda", "case": "dense-2-31", "event": "evaluated"}
+{"arm": "torch_cuda", "case": "dense-2-76", "event": "evaluated"}
+{"arm": "torch_cuda", "case": "dense-4-0", "event": "evaluated"}
+{"arm": "torch_cuda", "case": "dense-4-1", "event": "evaluated"}
+{"arm": "torch_cuda", "case": "dense-4-31", "event": "evaluated"}
+{"arm": "torch_cuda", "case": "dense-4-76", "event": "evaluated"}
+{"arm": "torch_cuda", "case": "timing-130011", "round": 0, "elapsed_ns": 8123131}
+{"arm": "torch_cuda", "case": "timing-130011", "round": 1, "elapsed_ns": 8103060}
+{"arm": "torch_cuda", "case": "timing-130011", "round": 2, "elapsed_ns": 7987361}
+{"arm": "torch_cuda", "case": "timing-130011", "round": 3, "elapsed_ns": 7980711}
+{"arm": "torch_cuda", "case": "timing-130012", "round": 0, "elapsed_ns": 8915910}
+{"arm": "torch_cuda", "case": "timing-130012", "round": 1, "elapsed_ns": 8782717}
+{"arm": "torch_cuda", "case": "timing-130012", "round": 2, "elapsed_ns": 8593675}
+{"arm": "torch_cuda", "case": "timing-130012", "round": 3, "elapsed_ns": 8697608}
+{"arm": "torch_cuda", "case": "timing-130013", "round": 0, "elapsed_ns": 11404081}
+{"arm": "torch_cuda", "case": "timing-130013", "round": 1, "elapsed_ns": 11503372}
+{"arm": "torch_cuda", "case": "timing-130013", "round": 2, "elapsed_ns": 11378711}
+{"arm": "torch_cuda", "case": "timing-130013", "round": 3, "elapsed_ns": 11137839}
+{"arm": "lwave_cuda", "sweep": 0, "event": "loaded"}
+{"arm": "lwave_cuda", "case": "timing-130011", "event": "evaluated"}
+{"arm": "lwave_cuda", "case": "timing-130012", "event": "evaluated"}
+{"arm": "lwave_cuda", "case": "timing-130013", "event": "evaluated"}
+{"arm": "lwave_cuda", "case": "raw-186011", "event": "evaluated"}
+{"arm": "lwave_cuda", "case": "raw-186012", "event": "evaluated"}
+{"arm": "lwave_cuda", "case": "raw-186013", "event": "evaluated"}
+{"arm": "lwave_cuda", "case": "dense-1-0", "event": "evaluated"}
+{"arm": "lwave_cuda", "case": "dense-1-1", "event": "evaluated"}
+{"arm": "lwave_cuda", "case": "dense-1-31", "event": "evaluated"}
+{"arm": "lwave_cuda", "case": "dense-1-76", "event": "evaluated"}
+{"arm": "lwave_cuda", "case": "dense-2-0", "event": "evaluated"}
+{"arm": "lwave_cuda", "case": "dense-2-1", "event": "evaluated"}
+{"arm": "lwave_cuda", "case": "dense-2-31", "event": "evaluated"}
+{"arm": "lwave_cuda", "case": "dense-2-76", "event": "evaluated"}
+{"arm": "lwave_cuda", "case": "dense-4-0", "event": "evaluated"}
+{"arm": "lwave_cuda", "case": "dense-4-1", "event": "evaluated"}
+{"arm": "lwave_cuda", "case": "dense-4-31", "event": "evaluated"}
+{"arm": "lwave_cuda", "case": "dense-4-76", "event": "evaluated"}
+{"arm": "lwave_cuda", "case": "timing-130011", "round": 0, "elapsed_ns": 4370189}
+{"arm": "lwave_cuda", "case": "timing-130011", "round": 1, "elapsed_ns": 4372768}
+{"arm": "lwave_cuda", "case": "timing-130011", "round": 2, "elapsed_ns": 4345910}
+{"arm": "lwave_cuda", "case": "timing-130011", "round": 3, "elapsed_ns": 4337078}
+{"arm": "lwave_cuda", "case": "timing-130012", "round": 0, "elapsed_ns": 5808801}
+{"arm": "lwave_cuda", "case": "timing-130012", "round": 1, "elapsed_ns": 5807431}
+{"arm": "lwave_cuda", "case": "timing-130012", "round": 2, "elapsed_ns": 5819292}
+{"arm": "lwave_cuda", "case": "timing-130012", "round": 3, "elapsed_ns": 5842552}
+{"arm": "lwave_cuda", "case": "timing-130013", "round": 0, "elapsed_ns": 8143772}
+{"arm": "lwave_cuda", "case": "timing-130013", "round": 1, "elapsed_ns": 7986622}
+{"arm": "lwave_cuda", "case": "timing-130013", "round": 2, "elapsed_ns": 8154032}
+{"arm": "lwave_cuda", "case": "timing-130013", "round": 3, "elapsed_ns": 8215864}
+{"arm": "lwave_cuda_full", "sweep": 0, "event": "loaded"}
+{"arm": "lwave_cuda_full", "case": "timing-130011", "event": "evaluated"}
+{"arm": "lwave_cuda_full", "case": "timing-130012", "event": "evaluated"}
+{"arm": "lwave_cuda_full", "case": "timing-130013", "event": "evaluated"}
+{"arm": "lwave_cuda_full", "case": "raw-186011", "event": "evaluated"}
+{"arm": "lwave_cuda_full", "case": "raw-186012", "event": "evaluated"}
+{"arm": "lwave_cuda_full", "case": "raw-186013", "event": "evaluated"}
+{"arm": "lwave_cuda_full", "case": "dense-1-0", "event": "evaluated"}
+{"arm": "lwave_cuda_full", "case": "dense-1-1", "event": "evaluated"}
+{"arm": "lwave_cuda_full", "case": "dense-1-31", "event": "evaluated"}
+{"arm": "lwave_cuda_full", "case": "dense-1-76", "event": "evaluated"}
+{"arm": "lwave_cuda_full", "case": "dense-2-0", "event": "evaluated"}
+{"arm": "lwave_cuda_full", "case": "dense-2-1", "event": "evaluated"}
+{"arm": "lwave_cuda_full", "case": "dense-2-31", "event": "evaluated"}
+{"arm": "lwave_cuda_full", "case": "dense-2-76", "event": "evaluated"}
+{"arm": "lwave_cuda_full", "case": "dense-4-0", "event": "evaluated"}
+{"arm": "lwave_cuda_full", "case": "dense-4-1", "event": "evaluated"}
+{"arm": "lwave_cuda_full", "case": "dense-4-31", "event": "evaluated"}
+{"arm": "lwave_cuda_full", "case": "dense-4-76", "event": "evaluated"}
+{"arm": "lwave_cuda_full", "case": "timing-130011", "round": 0, "elapsed_ns": 5151656}
+{"arm": "lwave_cuda_full", "case": "timing-130011", "round": 1, "elapsed_ns": 5096226}
+{"arm": "lwave_cuda_full", "case": "timing-130011", "round": 2, "elapsed_ns": 4880093}
+{"arm": "lwave_cuda_full", "case": "timing-130011", "round": 3, "elapsed_ns": 4954604}
+{"arm": "lwave_cuda_full", "case": "timing-130012", "round": 0, "elapsed_ns": 6155505}
+{"arm": "lwave_cuda_full", "case": "timing-130012", "round": 1, "elapsed_ns": 6051344}
+{"arm": "lwave_cuda_full", "case": "timing-130012", "round": 2, "elapsed_ns": 6083283}
+{"arm": "lwave_cuda_full", "case": "timing-130012", "round": 3, "elapsed_ns": 6056894}
+{"arm": "lwave_cuda_full", "case": "timing-130013", "round": 0, "elapsed_ns": 9340492}
+{"arm": "lwave_cuda_full", "case": "timing-130013", "round": 1, "elapsed_ns": 9092870}
+{"arm": "lwave_cuda_full", "case": "timing-130013", "round": 2, "elapsed_ns": 9070851}
+{"arm": "lwave_cuda_full", "case": "timing-130013", "round": 3, "elapsed_ns": 9382813}
+{"arm": "lwave_cuda_tf32", "sweep": 0, "event": "loaded"}
+{"arm": "lwave_cuda_tf32", "case": "timing-130011", "event": "evaluated"}
+{"arm": "lwave_cuda_tf32", "case": "timing-130012", "event": "evaluated"}
+{"arm": "lwave_cuda_tf32", "case": "timing-130013", "event": "evaluated"}
+{"arm": "lwave_cuda_tf32", "case": "raw-186011", "event": "evaluated"}
+{"arm": "lwave_cuda_tf32", "case": "raw-186012", "event": "evaluated"}
+{"arm": "lwave_cuda_tf32", "case": "raw-186013", "event": "evaluated"}
+{"arm": "lwave_cuda_tf32", "case": "dense-1-0", "event": "evaluated"}
+{"arm": "lwave_cuda_tf32", "case": "dense-1-1", "event": "evaluated"}
+{"arm": "lwave_cuda_tf32", "case": "dense-1-31", "event": "evaluated"}
+{"arm": "lwave_cuda_tf32", "case": "dense-1-76", "event": "evaluated"}
+{"arm": "lwave_cuda_tf32", "case": "dense-2-0", "event": "evaluated"}
+{"arm": "lwave_cuda_tf32", "case": "dense-2-1", "event": "evaluated"}
+{"arm": "lwave_cuda_tf32", "case": "dense-2-31", "event": "evaluated"}
+{"arm": "lwave_cuda_tf32", "case": "dense-2-76", "event": "evaluated"}
+{"arm": "lwave_cuda_tf32", "case": "dense-4-0", "event": "evaluated"}
+{"arm": "lwave_cuda_tf32", "case": "dense-4-1", "event": "evaluated"}
+{"arm": "lwave_cuda_tf32", "case": "dense-4-31", "event": "evaluated"}
+{"arm": "lwave_cuda_tf32", "case": "dense-4-76", "event": "evaluated"}
+{"arm": "lwave_cuda_tf32", "case": "timing-130011", "round": 0, "elapsed_ns": 3173029}
+{"arm": "lwave_cuda_tf32", "case": "timing-130011", "round": 1, "elapsed_ns": 3285108}
+{"arm": "lwave_cuda_tf32", "case": "timing-130011", "round": 2, "elapsed_ns": 3231769}
+{"arm": "lwave_cuda_tf32", "case": "timing-130011", "round": 3, "elapsed_ns": 3178128}
+{"arm": "lwave_cuda_tf32", "case": "timing-130012", "round": 0, "elapsed_ns": 4496500}
+{"arm": "lwave_cuda_tf32", "case": "timing-130012", "round": 1, "elapsed_ns": 4422189}
+{"arm": "lwave_cuda_tf32", "case": "timing-130012", "round": 2, "elapsed_ns": 4436789}
+{"arm": "lwave_cuda_tf32", "case": "timing-130012", "round": 3, "elapsed_ns": 4419349}
+{"arm": "lwave_cuda_tf32", "case": "timing-130013", "round": 0, "elapsed_ns": 6635279}
+{"arm": "lwave_cuda_tf32", "case": "timing-130013", "round": 1, "elapsed_ns": 6576628}
+{"arm": "lwave_cuda_tf32", "case": "timing-130013", "round": 2, "elapsed_ns": 6679878}
+{"arm": "lwave_cuda_tf32", "case": "timing-130013", "round": 3, "elapsed_ns": 6601158}
+{"arm": "lwave_cuda_tf32", "sweep": 1, "event": "loaded"}
+{"arm": "lwave_cuda_tf32", "case": "timing-130011", "round": 4, "elapsed_ns": 3254658}
+{"arm": "lwave_cuda_tf32", "case": "timing-130011", "round": 5, "elapsed_ns": 3268719}
+{"arm": "lwave_cuda_tf32", "case": "timing-130011", "round": 6, "elapsed_ns": 3244839}
+{"arm": "lwave_cuda_tf32", "case": "timing-130011", "round": 7, "elapsed_ns": 3242139}
+{"arm": "lwave_cuda_tf32", "case": "timing-130012", "round": 4, "elapsed_ns": 4309777}
+{"arm": "lwave_cuda_tf32", "case": "timing-130012", "round": 5, "elapsed_ns": 4411750}
+{"arm": "lwave_cuda_tf32", "case": "timing-130012", "round": 6, "elapsed_ns": 4426420}
+{"arm": "lwave_cuda_tf32", "case": "timing-130012", "round": 7, "elapsed_ns": 4411230}
+{"arm": "lwave_cuda_tf32", "case": "timing-130013", "round": 4, "elapsed_ns": 6825930}
+{"arm": "lwave_cuda_tf32", "case": "timing-130013", "round": 5, "elapsed_ns": 6699569}
+{"arm": "lwave_cuda_tf32", "case": "timing-130013", "round": 6, "elapsed_ns": 6845161}
+{"arm": "lwave_cuda_tf32", "case": "timing-130013", "round": 7, "elapsed_ns": 6394547}
+{"arm": "lwave_cuda_full", "sweep": 1, "event": "loaded"}
+{"arm": "lwave_cuda_full", "case": "timing-130011", "round": 4, "elapsed_ns": 5374398}
+{"arm": "lwave_cuda_full", "case": "timing-130011", "round": 5, "elapsed_ns": 5329268}
+{"arm": "lwave_cuda_full", "case": "timing-130011", "round": 6, "elapsed_ns": 5164986}
+{"arm": "lwave_cuda_full", "case": "timing-130011", "round": 7, "elapsed_ns": 5156626}
+{"arm": "lwave_cuda_full", "case": "timing-130012", "round": 4, "elapsed_ns": 6459318}
+{"arm": "lwave_cuda_full", "case": "timing-130012", "round": 5, "elapsed_ns": 6477798}
+{"arm": "lwave_cuda_full", "case": "timing-130012", "round": 6, "elapsed_ns": 6425087}
+{"arm": "lwave_cuda_full", "case": "timing-130012", "round": 7, "elapsed_ns": 6395217}
+{"arm": "lwave_cuda_full", "case": "timing-130013", "round": 4, "elapsed_ns": 9704826}
+{"arm": "lwave_cuda_full", "case": "timing-130013", "round": 5, "elapsed_ns": 9668286}
+{"arm": "lwave_cuda_full", "case": "timing-130013", "round": 6, "elapsed_ns": 9758066}
+{"arm": "lwave_cuda_full", "case": "timing-130013", "round": 7, "elapsed_ns": 9619306}
+{"arm": "lwave_cuda", "sweep": 1, "event": "loaded"}
+{"arm": "lwave_cuda", "case": "timing-130011", "round": 4, "elapsed_ns": 4015335}
+{"arm": "lwave_cuda", "case": "timing-130011", "round": 5, "elapsed_ns": 4101207}
+{"arm": "lwave_cuda", "case": "timing-130011", "round": 6, "elapsed_ns": 4389000}
+{"arm": "lwave_cuda", "case": "timing-130011", "round": 7, "elapsed_ns": 4122237}
+{"arm": "lwave_cuda", "case": "timing-130012", "round": 4, "elapsed_ns": 5966873}
+{"arm": "lwave_cuda", "case": "timing-130012", "round": 5, "elapsed_ns": 5389189}
+{"arm": "lwave_cuda", "case": "timing-130012", "round": 6, "elapsed_ns": 5391878}
+{"arm": "lwave_cuda", "case": "timing-130012", "round": 7, "elapsed_ns": 5393638}
+{"arm": "lwave_cuda", "case": "timing-130013", "round": 4, "elapsed_ns": 7864629}
+{"arm": "lwave_cuda", "case": "timing-130013", "round": 5, "elapsed_ns": 7720788}
+{"arm": "lwave_cuda", "case": "timing-130013", "round": 6, "elapsed_ns": 7916180}
+{"arm": "lwave_cuda", "case": "timing-130013", "round": 7, "elapsed_ns": 7855559}
+{"arm": "torch_cuda", "sweep": 1, "event": "loaded"}
+{"arm": "torch_cuda", "case": "timing-130011", "round": 4, "elapsed_ns": 8201392}
+{"arm": "torch_cuda", "case": "timing-130011", "round": 5, "elapsed_ns": 8243634}
+{"arm": "torch_cuda", "case": "timing-130011", "round": 6, "elapsed_ns": 8272144}
+{"arm": "torch_cuda", "case": "timing-130011", "round": 7, "elapsed_ns": 8455716}
+{"arm": "torch_cuda", "case": "timing-130012", "round": 4, "elapsed_ns": 9458364}
+{"arm": "torch_cuda", "case": "timing-130012", "round": 5, "elapsed_ns": 9517304}
+{"arm": "torch_cuda", "case": "timing-130012", "round": 6, "elapsed_ns": 10290401}
+{"arm": "torch_cuda", "case": "timing-130012", "round": 7, "elapsed_ns": 9416353}
+{"arm": "torch_cuda", "case": "timing-130013", "round": 4, "elapsed_ns": 12093317}
+{"arm": "torch_cuda", "case": "timing-130013", "round": 5, "elapsed_ns": 12166268}
+{"arm": "torch_cuda", "case": "timing-130013", "round": 6, "elapsed_ns": 12068288}
+{"arm": "torch_cuda", "case": "timing-130013", "round": 7, "elapsed_ns": 11864995}
+{"arm": "lwave_cpu", "sweep": 1, "event": "loaded"}
+{"arm": "lwave_cpu", "case": "timing-130011", "round": 4, "elapsed_ns": 46695015}
+{"arm": "lwave_cpu", "case": "timing-130011", "round": 5, "elapsed_ns": 46048689}
+{"arm": "lwave_cpu", "case": "timing-130011", "round": 6, "elapsed_ns": 53487834}
+{"arm": "lwave_cpu", "case": "timing-130011", "round": 7, "elapsed_ns": 49719641}
+{"arm": "lwave_cpu", "case": "timing-130012", "round": 4, "elapsed_ns": 64008908}
+{"arm": "lwave_cpu", "case": "timing-130012", "round": 5, "elapsed_ns": 70033381}
+{"arm": "lwave_cpu", "case": "timing-130012", "round": 6, "elapsed_ns": 73994816}
+{"arm": "lwave_cpu", "case": "timing-130012", "round": 7, "elapsed_ns": 71297412}
+{"arm": "lwave_cpu", "case": "timing-130013", "round": 4, "elapsed_ns": 115847528}
+{"arm": "lwave_cpu", "case": "timing-130013", "round": 5, "elapsed_ns": 87523447}
+{"arm": "lwave_cpu", "case": "timing-130013", "round": 6, "elapsed_ns": 97593266}
+{"arm": "lwave_cpu", "case": "timing-130013", "round": 7, "elapsed_ns": 101467020}
+{"arm": "torch_cpu", "sweep": 1, "event": "loaded"}
+{"arm": "torch_cpu", "case": "timing-130011", "round": 4, "elapsed_ns": 92292198}
+{"arm": "torch_cpu", "case": "timing-130011", "round": 5, "elapsed_ns": 93262387}
+{"arm": "torch_cpu", "case": "timing-130011", "round": 6, "elapsed_ns": 87163023}
+{"arm": "torch_cpu", "case": "timing-130011", "round": 7, "elapsed_ns": 89338753}
+{"arm": "torch_cpu", "case": "timing-130012", "round": 4, "elapsed_ns": 95323806}
+{"arm": "torch_cpu", "case": "timing-130012", "round": 5, "elapsed_ns": 94415827}
+{"arm": "torch_cpu", "case": "timing-130012", "round": 6, "elapsed_ns": 92148808}
+{"arm": "torch_cpu", "case": "timing-130012", "round": 7, "elapsed_ns": 104428566}
+{"arm": "torch_cpu", "case": "timing-130013", "round": 4, "elapsed_ns": 161733124}
+{"arm": "torch_cpu", "case": "timing-130013", "round": 5, "elapsed_ns": 157062432}
+{"arm": "torch_cpu", "case": "timing-130013", "round": 6, "elapsed_ns": 165747129}
+{"arm": "torch_cpu", "case": "timing-130013", "round": 7, "elapsed_ns": 185309053}

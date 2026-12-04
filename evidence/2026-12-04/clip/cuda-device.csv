@@ -1,0 +1,2 @@
+name, driver_version, memory.total [MiB], memory.used [MiB], compute_cap
+NVIDIA GeForce RTX 3080, 615.78.08, 10240 MiB, 4365 MiB, 8.6

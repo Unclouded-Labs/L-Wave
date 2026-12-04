@@ -1,0 +1,36 @@
+[
+  {
+    "images": [
+      "image-130011-0.png"
+    ],
+    "seed": 130011,
+    "texts": [
+      "An ink drawing of seed 130011 &amp; a caf\u00e9.",
+      "  Parcel 130011\t with a handwritten label.  "
+    ]
+  },
+  {
+    "images": [
+      "image-130012-0.png",
+      "image-130012-1.png"
+    ],
+    "seed": 130012,
+    "texts": [
+      "An ink drawing of seed 130012 &amp; a caf\u00e9."
+    ]
+  },
+  {
+    "images": [
+      "image-130013-0.png",
+      "image-130013-1.png",
+      "image-130013-2.png"
+    ],
+    "seed": 130013,
+    "texts": [
+      "An ink drawing of seed 130013 &amp; a caf\u00e9.",
+      "  Parcel 130013\t with a handwritten label.  ",
+      "<|endoftext|> hinge 130013 <|startoftext|> on dark wood.",
+      "\u96ea on a bicycle rack 130013."
+    ]
+  }
+]

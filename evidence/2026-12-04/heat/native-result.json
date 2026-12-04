@@ -1,0 +1,85 @@
+{
+  "qualified": true,
+  "native_regions": 50,
+  "native_entry": 2406576,
+  "native_qualification": "<heat-run>/native/native-qualification.json",
+  "rounds": [
+    {
+      "compiled_source_sha256": "390e77a9efa8193c23e907eede837bcc07029b7c0fc8ac01542ac421ffb7f71b",
+      "recovered_sha256": "28b82513bd045cd8df72034e23411c29968faf1dfd79c02e2eb320291786c4cd",
+      "structure_sha256": "73777e8dec5bcee8514cd7dcef92122a8b8a90e3737e2e5f1052b593a31aae5b",
+      "llvm_sha256": "8b5b8ecbed4f6ac1b5c4331259ce1832beb6506b3ab4ec3d101f3b348eb4bad1",
+      "compiler": [
+        "clang",
+        "-O2",
+        "-march=x86-64-v3",
+        "-fPIC",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-fno-unroll-loops",
+        "-fno-inline-functions",
+        "-fno-discard-value-names",
+        "-S",
+        "-emit-llvm",
+        "<heat-run>/native/machine/recovered.c",
+        "-o",
+        "<heat-run>/native/round-1/disclosure/module.ll"
+      ],
+      "qualification": "<heat-run>/native/round-1/qualification.json"
+    },
+    {
+      "compiled_source_sha256": "28b82513bd045cd8df72034e23411c29968faf1dfd79c02e2eb320291786c4cd",
+      "recovered_sha256": "b44a9ecdb556a454e604f07c78dc3cfe3890046904929a67afc75b9afb0ae666",
+      "structure_sha256": "d5cba8c6ac1ed5cae8767e9fa299f8b9681973e0c9874f490a7e09ee681864d9",
+      "llvm_sha256": "6f42e8294b33d13ea785f1a3b303f07e6338ecfd55fa4c00402e6ef889b4b052",
+      "compiler": [
+        "clang",
+        "-O2",
+        "-march=x86-64-v3",
+        "-fPIC",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-fno-unroll-loops",
+        "-fno-inline-functions",
+        "-fno-discard-value-names",
+        "-S",
+        "-emit-llvm",
+        "<heat-run>/native/round-1/emitted/recovered.c",
+        "-o",
+        "<heat-run>/native/round-2/disclosure/module.ll"
+      ],
+      "qualification": "<heat-run>/native/round-2/qualification.json"
+    },
+    {
+      "compiled_source_sha256": "b44a9ecdb556a454e604f07c78dc3cfe3890046904929a67afc75b9afb0ae666",
+      "recovered_sha256": "b44a9ecdb556a454e604f07c78dc3cfe3890046904929a67afc75b9afb0ae666",
+      "structure_sha256": "d5cba8c6ac1ed5cae8767e9fa299f8b9681973e0c9874f490a7e09ee681864d9",
+      "llvm_sha256": "624b7ddd37883a9d5871138cab4655466f55337ce5be28a5dc34adb03b6fb80b",
+      "compiler": [
+        "clang",
+        "-O2",
+        "-march=x86-64-v3",
+        "-fPIC",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-fno-unroll-loops",
+        "-fno-inline-functions",
+        "-fno-discard-value-names",
+        "-S",
+        "-emit-llvm",
+        "<heat-run>/native/round-2/emitted/recovered.c",
+        "-o",
+        "<heat-run>/native/round-3/disclosure/module.ll"
+      ],
+      "qualification": "<heat-run>/native/round-3/qualification.json"
+    }
+  ],
+  "library": "<heat-run>/native/round-3/module.so",
+  "stable_c": "<heat-run>/native/round-3/emitted/recovered.c"
+}

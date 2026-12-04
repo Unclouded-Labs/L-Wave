@@ -1,0 +1,113 @@
+{
+  "model_revision": "sha256:4cada1a09d8b61a98b0a852743315dc84efde62e55b8c5da173d5937157fed19",
+  "workspace_id": "clip-vit-b32-patch-coefficient-generation",
+  "target": "clip.visual.conv1.weight",
+  "method": {
+    "name": "clip-pcmb-causal-pair-average",
+    "version": "1",
+    "sha256": "80028bd933a597afaed1de5d0201821bc178a41328e80913b7bae1e64e4ab171",
+    "engine_source_sha256": "26b94cfe3516dff178a1cc70fcb76207c6b7b4ca3c17fc5e4c460bcb86e5091f",
+    "engine_binary_sha256": "50df31812252b46bdcd7f869d7af34822c71e7eb55437e4c7ba4af97e2b31b1b",
+    "independent_checker_sha256": "1c8d7e671bf8690579d05cff156debe8dfa9d544f693764b8e43ba7395b30a87"
+  },
+  "limits": "Causal integer means of two distinct earlier positions with two matching keys, two windows, and magnitude or error histories. Oracle selects any pair for free. Novel means absent from both single-copy histories of the same key and window. Reused regression filters. No code bytes or native comparison credit.",
+  "original_subject": {
+    "bpe_sha256": "924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a",
+    "checkpoint_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+    "openai_revision": "d05afc436d78f1c48dc0dbf8e5980a9d471f35f6"
+  },
+  "typed_patch_sha256": "6134aa34b955e5c901413d7f54e131fb900030aa9b1786e716032353cbb524b5",
+  "shipped_coefficients_sha256": "7bb1d5623f93a4e5d9185bfda83db32350b82d94fa492655e924d17492ccfa36",
+  "patch_magnitude_packet_sha256": "59139a5c2656991d20e7399ee7ac13720136dd2d9b53046b2ad8ebcd3f5a5469",
+  "artifacts": {
+    "graph-acquisition.json": "7e90cef7809f9f6ca158658f6ce0c619a737ef30b944f0f3d18dee1d907f06fe",
+    "cold-confirmation.json": "267ae635854a30b2c397fb386d010e9674ad81079a186391b9c022065d8ddf3c",
+    "bundle.sha256": "5a0f50f134f33a8b9c1950c716aecc548aca2edded129d990908c3365434519b",
+    "qualification.sha256": "fb2802d4534f0773ba29f07f267ff103724e3d7654f2a6bac07d5f7839462ae9",
+    "pair-average-refit.json": "8f15f121cf25a9a83bc0fe9278c7cf60d9aec837bfbb22d3477d4634d196e1af",
+    "native-patch.json": "5983454f82103140d2c788551526a02c91ac30c111f3f90233c69297d4f9c63f",
+    "detached.json": "965a2f047d025206ee1069bed8b363846ea09bb72b8bf0a7c95c05965e1ed998",
+    "pcm9-refit.json": "855b8b0d325c383f9790844ca9f1263476460942b63652c79f20e17bc79d6d26",
+    "repeat-mode-refit.json": "abe56b1c99c03be7def0ac56c853b815bf0755d7889e5f1ab6912e4b93b0dc36",
+    "quantile-refit.json": "b189e7200c61e6472e7dece098da535a6d2223e7b1ddfb924b609bc1368b1fc4",
+    "paired-donor-refit.json": "875b7d435ff5edcfb39ab76ae015eeb6558a74b5ecc84f87dcb8acc0697651b9",
+    "pcm7-acquisition.json": "a037a43196242e1d3e9cacb473b81931ff3d66f0b2fe4e174a49b0ec35614354",
+    "pcm8-acquisition.json": "e7f1af5eafdbfd63de8d6581d359e44de489a1d2062e97b4804c469ef3b757f7",
+    "ranks.json": "899a3e75e64f7d28fb5a0a3ca3d3529365842a1ac5a20fa72b0384f76d40b9c0",
+    "acquire-pcm7.py": "533b2a7706fd9bc2e223d2ace1c3a8901f754d3713997590028fbb73506f6ff1",
+    "acquire-pcm8.py": "c17692a035f9ed757c0b6bbe497fb585306360a5e9cdf8c5a2caae46083031a2",
+    "cold-qualify": "3bd12fc1eea6d3f165f890346333bbeec9740153c1a9e2be10f8d536f6c7217f",
+    "cold-refresh.txt": "53422c8528c2839be419560457e3948615e8c8c0b6929d7c03d5f47c696f450b",
+    "qualification-receipt.py": "3aec0739544f0089edd1774421f76a01f8a6e5f26638d34a069df6571d23246a",
+    "qualify": "bbc7cfdf0c3d37973bf56d3c106485df1f553a7b3c8d85854afb3f74119b8cfb",
+    "native-qualify": "f51c23d11a86252914dca488feeb58248018b9caa03827742fa297a151e3f144",
+    "native-patch-check.py": "2371cfbe517033a1b2dc2bca893d7e797257ed62a84eee3841fb12de035dcf2d",
+    "owned-clip.py": "39175e420d058ec930d2eedefb9a11ebaa9d486c9538a64ddf3465532cbd3c5e",
+    "pcmc/packet.json": "3782a8098ee9093b020109fb69b98854649d35776fefbc5e8e3f8e2b3f337bf5",
+    "pcmc/compiled-replay.json": "dc5c76c0f9924b83069e3bcca1f96b15e0630c5a2c1d0f0d1ee3e420f819b046",
+    "pcmc/linked-replay.json": "a574fc31f88ef1ad4d464eca900aece0339d7b1ff7fd1eb6d37f1968ef9d6c42",
+    "causal-pair-averages/result.json": "8f15f121cf25a9a83bc0fe9278c7cf60d9aec837bfbb22d3477d4634d196e1af",
+    "causal-repeat-mode/result.json": "abe56b1c99c03be7def0ac56c853b815bf0755d7889e5f1ab6912e4b93b0dc36",
+    "causal-pair-averages/screen_average.py": "80028bd933a597afaed1de5d0201821bc178a41328e80913b7bae1e64e4ab171",
+    "causal-pair-averages/average.c": "26b94cfe3516dff178a1cc70fcb76207c6b7b4ca3c17fc5e4c460bcb86e5091f",
+    "causal-pair-averages/check_membership.c": "1c8d7e671bf8690579d05cff156debe8dfa9d544f693764b8e43ba7395b30a87",
+    "pcmc/source/coefficient_patch_magnitude.c": "d5470a7c9474f1bbc13ddca1bbf1e7dee5b929041a2e3fac5f1c63782a2feb56",
+    "quantile-transport/result.json": "b189e7200c61e6472e7dece098da535a6d2223e7b1ddfb924b609bc1368b1fc4",
+    "paired-donor/result.json": "875b7d435ff5edcfb39ab76ae015eeb6558a74b5ecc84f87dcb8acc0697651b9"
+  },
+  "observed": {
+    "new_exact_words_outside_same_window_single_copy": 11,
+    "net_exact_gain_vs_pcmb": 3,
+    "magnitude_packet_change_vs_pcmb": -133,
+    "pair_average_oracle_minimum_corrections": 527664,
+    "patch_words": 2359296,
+    "correct_without_magnitude_residual": 2576,
+    "held_patch_words": 1769472,
+    "held_correct_without_magnitude_residual": 1837,
+    "remaining_nonzero_corrections": 2356720,
+    "magnitude_packet_bytes": 3638428,
+    "public_operand_fills": 306,
+    "public_operand_words": 151288406,
+    "native_verified_words_across_comparisons": 1462464,
+    "torch_free_restored_text_words": 25336320,
+    "torch_free_dense_comparison_words": 1446540,
+    "shipped_bundle_bytes": 364521200,
+    "shipped_bundle_change_vs_pcmb": 4096,
+    "reconstructed_identical_files": 20,
+    "reconstructed_prior_graph_references": 0
+  },
+  "model_progress": [
+    {
+      "key": "visual-patch-magnitudes",
+      "kind": "learned",
+      "title": "Explain the learned weights",
+      "scope": "CLIP visual patch binary16 magnitudes",
+      "state": "in_progress",
+      "disposition": "retained",
+      "metrics": [
+        {
+          "label": "Predicted without correction",
+          "unit": "patch magnitudes",
+          "value": 2576,
+          "total": 2359296,
+          "detail": "PCMC adds causal pair averages to PCMB while retaining the existing signs and prior decoded weight dependencies."
+        },
+        {
+          "label": "Previously scored filters predicted exactly",
+          "unit": "patch magnitudes",
+          "value": 1837,
+          "total": 1769472,
+          "detail": "The pair-average routes were trained on filters 0\u2013191. The existing filters 192\u2013767 served as a regression panel."
+        },
+        {
+          "label": "Still stored",
+          "unit": "nonzero magnitude corrections",
+          "value": 2356720,
+          "detail": "The complete exact magnitude packet is 3,638,428 bytes."
+        }
+      ],
+      "summary": "PCMC reproduces the original patch words, all 306 public fills and the complete 20-file cold bundle.",
+      "remaining": "The decoder depends on stored signs, prior decoded weights and the residual stream. Even with free pair selection, the tested family requires at least 527,664 corrections. Whole-model coverage is unmeasured."
+    }
+  ]
+}

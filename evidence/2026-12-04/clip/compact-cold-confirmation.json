@@ -1,0 +1,12 @@
+{
+  "bundle_files_byte_identical": 20,
+  "original_subject": {
+    "bpe_sha256": "924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a",
+    "checkpoint_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+    "openai_revision": "d05afc436d78f1c48dc0dbf8e5980a9d471f35f6"
+  },
+  "original_graph_acquisitions_compared_with_prior_recovery": false,
+  "selection": "patch-word-context",
+  "derived_patch_sign_packet_sha256": "47c3f53eded9648ecee63b78884793766b33ea428cae902538c818c9dea2c278",
+  "magnitude_packet_sha256": "ab709c1deb03335f87f55f7684da42fd69c21fe222cc54e0a21d98a9a98a07e5"
+}

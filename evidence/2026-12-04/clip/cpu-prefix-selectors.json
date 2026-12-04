@@ -1,0 +1,22 @@
+{
+  "left_only": {
+    "count": 0,
+    "first": []
+  },
+  "right_only": {
+    "count": 0,
+    "first": []
+  },
+  "left_duplicates": {
+    "count": 0,
+    "first": []
+  },
+  "right_duplicates": {
+    "count": 0,
+    "first": []
+  },
+  "changed": {
+    "count": 0,
+    "first": []
+  }
+}

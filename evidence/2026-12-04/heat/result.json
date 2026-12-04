@@ -1,0 +1,8 @@
+{
+  "outcome": "qualified",
+  "training_seed": 612131,
+  "external_repairs": 0,
+  "isolated_field_matches": 6244,
+  "native": "<heat-run>/native",
+  "stable_c": "<heat-run>/native/round-3/emitted/recovered.c"
+}

@@ -1,0 +1,191 @@
+{
+  "baseline": "baseline",
+  "candidate": "candidate",
+  "metric": "elapsed_ns",
+  "overall": {
+    "baseline_ns": {
+      "n": 42,
+      "sum": 33121173726,
+      "mean": 788599374.4285715,
+      "median": 290203612.5,
+      "p95": 3287412461
+    },
+    "candidate_ns": {
+      "n": 42,
+      "sum": 7400698004,
+      "mean": 176207095.33333334,
+      "median": 71542898.0,
+      "p95": 719690135
+    },
+    "candidate_minus_baseline_ns": {
+      "n": 42,
+      "sum": -25720475722,
+      "mean": -612392279.0952381,
+      "median": -223869887.5,
+      "p95": -177021443
+    },
+    "faster": 42,
+    "tied": 0,
+    "slower": 0,
+    "execution_orders": {
+      "baseline/candidate": 21,
+      "candidate/baseline": 21
+    }
+  },
+  "groups": {
+    "phase": {
+      "first_request": {
+        "baseline_ns": {
+          "n": 6,
+          "sum": 20255159460,
+          "mean": 3375859910,
+          "median": 3247936896.5,
+          "p95": 3779307270
+        },
+        "candidate_ns": {
+          "n": 6,
+          "sum": 4403895937,
+          "mean": 733982656.1666666,
+          "median": 719098262.5,
+          "p95": 1033137244
+        },
+        "candidate_minus_baseline_ns": {
+          "n": 6,
+          "sum": -15851263523,
+          "mean": -2641877253.8333335,
+          "median": -2644614572.0,
+          "p95": -2489954942
+        },
+        "faster": 6,
+        "tied": 0,
+        "slower": 0,
+        "execution_orders": {
+          "baseline/candidate": 3,
+          "candidate/baseline": 3
+        }
+      },
+      "warm": {
+        "baseline_ns": {
+          "n": 36,
+          "sum": 12866014266,
+          "mean": 357389285.1666667,
+          "median": 285924693.5,
+          "p95": 552116568
+        },
+        "candidate_ns": {
+          "n": 36,
+          "sum": 2996802067,
+          "mean": 83244501.8611111,
+          "median": 68971574.0,
+          "p95": 123255896
+        },
+        "candidate_minus_baseline_ns": {
+          "n": 36,
+          "sum": -9869212199,
+          "mean": -274144783.3055556,
+          "median": -212452859.0,
+          "p95": -176729521
+        },
+        "faster": 36,
+        "tied": 0,
+        "slower": 0,
+        "execution_orders": {
+          "baseline/candidate": 18,
+          "candidate/baseline": 18
+        }
+      }
+    },
+    "seed": {
+      "130011": {
+        "baseline_ns": {
+          "n": 14,
+          "sum": 9918139404,
+          "mean": 708438528.8571428,
+          "median": 246546338.5,
+          "p95": 3705637113
+        },
+        "candidate_ns": {
+          "n": 14,
+          "sum": 2411990170,
+          "mean": 172285012.14285713,
+          "median": 62650723.0,
+          "p95": 947450028
+        },
+        "candidate_minus_baseline_ns": {
+          "n": 14,
+          "sum": -7506149234,
+          "mean": -536153516.71428573,
+          "median": -181906466.0,
+          "p95": -172126868
+        },
+        "faster": 14,
+        "tied": 0,
+        "slower": 0,
+        "execution_orders": {
+          "baseline/candidate": 7,
+          "candidate/baseline": 7
+        }
+      },
+      "130012": {
+        "baseline_ns": {
+          "n": 14,
+          "sum": 9733947055,
+          "mean": 695281932.5,
+          "median": 287525303.0,
+          "p95": 3208461332
+        },
+        "candidate_ns": {
+          "n": 14,
+          "sum": 2015682573,
+          "mean": 143977326.64285713,
+          "median": 70483808.0,
+          "p95": 718506390
+        },
+        "candidate_minus_baseline_ns": {
+          "n": 14,
+          "sum": -7718264482,
+          "mean": -551304605.8571428,
+          "median": -217007865.0,
+          "p95": -209684339
+        },
+        "faster": 14,
+        "tied": 0,
+        "slower": 0,
+        "execution_orders": {
+          "candidate/baseline": 7,
+          "baseline/candidate": 7
+        }
+      },
+      "130013": {
+        "baseline_ns": {
+          "n": 14,
+          "sum": 13469087267,
+          "mean": 962077661.9285715,
+          "median": 546791920.0,
+          "p95": 3779307270
+        },
+        "candidate_ns": {
+          "n": 14,
+          "sum": 2973025261,
+          "mean": 212358947.2142857,
+          "median": 120827888.5,
+          "p95": 1033137244
+        },
+        "candidate_minus_baseline_ns": {
+          "n": 14,
+          "sum": -10496062006,
+          "mean": -749718714.7142857,
+          "median": -427920408.0,
+          "p95": -406962572
+        },
+        "faster": 14,
+        "tied": 0,
+        "slower": 0,
+        "execution_orders": {
+          "baseline/candidate": 7,
+          "candidate/baseline": 7
+        }
+      }
+    }
+  }
+}
