@@ -23,3 +23,28 @@ Independent execution must be demonstrated without the original components that 
 A published result should include sufficient source, instructions and evidence to reproduce its stated qualification, subject to applicable redistribution rights. Record the version of the recovered implementation and the subject used for comparison.
 
 Report unsupported cases and negative results when they affect the interpretation of a finding. Do not treat agreement on a finite test panel as proof of unrestricted equivalence.
+
+## Benchmarks
+
+Identify the baseline implementation, hardware, software versions, precision,
+batch shape and thread settings. Define whether timing includes preprocessing,
+file decoding, transfers, synchronization, loading and serialization. Report
+warm requests separately from fresh-process startup, with the number of trials
+and the aggregation used.
+
+A representation that has not been timed under the same protocol does not
+inherit another build's performance. A faster control that fails numerical
+qualification is not an accepted replacement.
+
+## Public exports
+
+Distinguish the original research artifact from an adaptation prepared for
+publication. If a dependency, math kernel, data layout or build target changes,
+identify the change and report the export's own verification separately. Copying
+a recorded result into the repository does not mean that the run was repeated
+while preparing the update.
+
+Use immutable source revisions and content hashes where available. Mark selected
+ledger excerpts as excerpts; do not present them as complete raw experiment
+data. Remove private host paths from public material and document redactions.
+

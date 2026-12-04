@@ -25,3 +25,17 @@ Recovery can take place at different levels. These are not interchangeable claim
 A program may reproduce a model's arithmetic while retaining all of its learned coefficients. This is a valid executable recovery, but it does not establish that the higher-level algorithm has been recovered.
 
 Compression, performance improvements and improved interpretability are separate research questions. They are not requirements for executable recovery.
+
+## Current results
+
+The [December 2026 status](STATUS.md) records qualified executable recovery for
+CLIP and trained heat programs alongside the mathematical work that remains
+open. [Other model results](research/models-status.md) have their own boundaries:
+runtime independence, task scope, numerical precision and retained learned data
+must be read separately for each subject.
+
+An encoded parameter table, a generator that reconstructs a known training run,
+and a mathematical explanation of the learned function are different results.
+Report which one an experiment establishes. Completion of a lowering or
+packaging step does not close the broader decompilation investigation.
+

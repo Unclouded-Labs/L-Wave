@@ -1,0 +1,395 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-04",
+  "source_commit": "0369e1f0ef446b81e285c0709cc70b0ee4c59c5d",
+  "evidence_level": "Selected archived research-ledger excerpts. No fresh model experiments were run for this public status export.",
+  "provenance_file": "other-models-provenance.md",
+  "models": [
+    {
+      "id": "heat-native-recovery",
+      "subject": "Independent two-encoder heat model, seed 612131",
+      "status": "qualified native executable recovery; learned coefficient structure unresolved",
+      "scope": "Frozen heat topology and x86-64 instruction grammar",
+      "metrics": {
+        "native_regions": 50,
+        "abi_arguments": 40,
+        "wrapper_calls": 22,
+        "whole_program_bitwise_values": 1577091,
+        "terminal_intervention_cases": 45,
+        "tanh_bitwise_values": 1722912,
+        "fp64_contraction_bitwise_values": 506250,
+        "isolated_field_values": 6244,
+        "learned_positions": 67617,
+        "decoded_coefficient_bytes": 283240,
+        "post_seal_hints_or_repairs": 0
+      },
+      "limitations": [
+        "Earlier seed 612031 sealed decoder refusal remains rejected.",
+        "This result is not unrestricted architecture-independent decompilation.",
+        "Remaining learned coefficients are not mathematically explained."
+      ],
+      "source": {
+        "id": "heat-native-recovery",
+        "source_path": "research/cge/evidence.md",
+        "source_blob": "03fd19f526efbe0d2425f178e4c55a58427e7a15",
+        "source_commit": "0369e1f0ef446b81e285c0709cc70b0ee4c59c5d",
+        "source_section": "Qualify prospective whole-heat recovery after the latch repair",
+        "evidence_level": "archived_research_ledger",
+        "raw_receipts_included": false
+      }
+    },
+    {
+      "id": "chebyshev-replica",
+      "subject": "Chebyshev heat replica with captured CPU GELU",
+      "status": "qualified native numerical recovery",
+      "metrics": {
+        "retained_learned_occurrences": 16745,
+        "original_elf_fp32_values_per_compilation": 2072878,
+        "intervention_values_included": 1009792,
+        "isolated_native_values": 30361,
+        "numerical_imports": 0,
+        "compile_decompile_rounds": 3
+      },
+      "limitations": [
+        "Fixed point in rounds two and three under the pinned compiler and CPU numerical contract.",
+        "All learned coefficients remain retained.",
+        "Other host dispatch and floating-point exception flags remain unqualified."
+      ],
+      "source": {
+        "id": "chebyshev-replica",
+        "source_path": "research/cge/evidence.md",
+        "source_blob": "03fd19f526efbe0d2425f178e4c55a58427e7a15",
+        "source_commit": "0369e1f0ef446b81e285c0709cc70b0ee4c59c5d",
+        "source_section": "Recover the replica's remaining GELU kernel",
+        "evidence_level": "archived_research_ledger",
+        "raw_receipts_included": false
+      }
+    },
+    {
+      "id": "heat-rewrite-transfer",
+      "subject": "Heat actuator fold experiments",
+      "status": "initial-subject approximate folds qualified; cohort transfer and joint candidate rejected",
+      "metrics": {
+        "initial_individual_fold_bundle_bytes": 25554,
+        "initial_individual_fold_saving_bytes": 532,
+        "replica_cohort_size": 12,
+        "tested_pair_merges": 5952,
+        "qualified_pair_merges": 0,
+        "joint_candidate_seed": 613431,
+        "joint_broad_box_code_error_percent": 0.205018,
+        "code_gate_percent": 0.2,
+        "joint_broad_box_field_error_percent": 0.117392,
+        "accepted_transfer_saving_bytes": 0
+      },
+      "limitations": [
+        "Initial fold qualification is not an exact equivalence claim.",
+        "Joint candidate stopped at calibration before held confirmation.",
+        "Do not sum separate alternative fold savings as a composed reduction."
+      ],
+      "source": {
+        "id": "heat-rewrite-transfer",
+        "source_path": "research/ns/evidence.md",
+        "source_blob": "f2a37755cbf5041cb18aedbf0226ae03063c4718",
+        "source_commit": "0369e1f0ef446b81e285c0709cc70b0ee4c59c5d",
+        "source_section": "Heat actuator fold ranker; Compare the frozen pair ranker on 12 fresh replicas; Fit a joint width-31 executable on seed 613431",
+        "evidence_level": "archived_research_ledger",
+        "raw_receipts_included": false
+      }
+    },
+    {
+      "id": "weighted-graph-processor",
+      "subject": "Independently trained weighted graph processor and source-edited variant",
+      "status": "qualified bounded source-to-weights-to-source round trip",
+      "metrics": {
+        "fresh_local_probes_per_arm": 512,
+        "dynamic_histories_and_routes_per_arm": 128,
+        "state_edit_cases_per_arm": 128,
+        "route_penalty_witnesses": 4
+      },
+      "limitations": [
+        "Graph reductions, predecessor storage, iteration and edit scheduling were supplied by the target runtime.",
+        "Fidelity includes native transient task errors, distinct from settled shortest-path correctness."
+      ],
+      "source": {
+        "id": "weighted-graph-processor",
+        "source_path": "research/extraction/evidence.md",
+        "source_blob": "63ab453e2037bc9c8b8446270f8331bde397c4e0",
+        "source_commit": "0369e1f0ef446b81e285c0709cc70b0ee4c59c5d",
+        "source_section": "ME-D6e · Dynamic graph continuations; ME-D8 · Weighted graph source-to-weights-to-source round trip",
+        "evidence_level": "archived_research_ledger",
+        "raw_receipts_included": false
+      }
+    },
+    {
+      "id": "qwen-and-tinyllama",
+      "subject": "Qwen2.5-0.5B-Instruct and TinyLlama 1.1B Chat",
+      "status": "standalone text paths qualified against current native execution",
+      "metrics": {
+        "qwen_tensor_comparisons": 72854,
+        "qwen_trajectories": 80,
+        "qwen_retained_learned_scalars": 493880289,
+        "tinyllama_tensor_comparisons": 60903,
+        "tinyllama_trajectories": 36,
+        "tinyllama_retained_learned_scalars": 1099850763,
+        "ordinary_text_cases_per_model": 18,
+        "tokenizer_control_cases_per_model": 12
+      },
+      "runtime": "PyTorch tensor primitives; Qwen tokenizer also uses Python regex",
+      "limitations": [
+        "Most learned data remain retained.",
+        "TinyLlama current-stock agreement does not repair the historical archive mismatch.",
+        "Single-user text interface and registered intervention panels bound the claim."
+      ],
+      "public_runtime_included": false,
+      "source": {
+        "id": "qwen-and-tinyllama",
+        "source_path": "research/extraction/evidence.md",
+        "source_blob": "63ab453e2037bc9c8b8446270f8331bde397c4e0",
+        "source_commit": "0369e1f0ef446b81e285c0709cc70b0ee4c59c5d",
+        "source_section": "Standalone single-user text boundary; Standalone TinyLlama continuation and stock replay",
+        "evidence_level": "archived_research_ledger",
+        "raw_receipts_included": false
+      }
+    },
+    {
+      "id": "folding-research-configuration",
+      "subject": "Pinned ESMFold structure-module-only research checkpoint with zero outer trunk blocks",
+      "status": "complete emitted execution; later readout composition qualified from a predecessor",
+      "metrics": {
+        "python_output_archive_requests": 21,
+        "encoder_operand_writes": 28,
+        "refinement_writes": 32,
+        "later_readout_retained_learned_scalars": 11558365,
+        "later_readout_sign_bits": 384,
+        "later_readout_bundle_bytes": 36736543,
+        "later_fresh_readout_outputs": 12,
+        "later_paired_effects": 9
+      },
+      "runtime": "PyTorch tensor primitives; no ESM/OpenFold module imports required",
+      "limitations": [
+        "Not a qualification of the standard full-scale ESMFold configuration.",
+        "Later readout stages reproduced from a qualified predecessor.",
+        "Two attempts from the original checkpoint ended in host memory kills; full fresh cold recovery of that later composition remains open."
+      ],
+      "public_runtime_included": false,
+      "source": {
+        "id": "folding-research-configuration",
+        "source_path": "research/extraction/evidence.md",
+        "source_blob": "63ab453e2037bc9c8b8446270f8331bde397c4e0",
+        "source_commit": "0369e1f0ef446b81e285c0709cc70b0ee4c59c5d",
+        "source_section": "Standalone sequence-to-structure execution; Complete sequence execution from emitted Python; Automatic recovery of the coupled readout from a qualified checkpoint stage",
+        "evidence_level": "archived_research_ledger",
+        "raw_receipts_included": false
+      }
+    },
+    {
+      "id": "classifier-acquisition",
+      "subject": "CE V0.5 paired current-locker classifier acquired from Qwen2.5-3B-Instruct observations",
+      "status": "qualified prospective acquisition and bounded task execution",
+      "metrics": {
+        "trigger_eligible_fallback_number": 36,
+        "qualification_correct": 48,
+        "qualification_total": 48,
+        "fresh_supported_correct": 48,
+        "fresh_supported_total": 48,
+        "native_fresh_supported_correct": 22,
+        "unsupported_exact_fallback": 12,
+        "native_model_calls": 60,
+        "routed_model_calls": 12,
+        "native_warm_request_sum_seconds": 28.685,
+        "routed_warm_request_sum_seconds": 14.885,
+        "warm_reduction_percent": 48.1,
+        "incremental_acquisition_seconds": 6.822,
+        "net_saving_after_one_acquisition_seconds": 6.977
+      },
+      "limitations": [
+        "Task family, verified operand projection and admission rule were supplied.",
+        "Historical callable acquisition and model setup were recorded separately from incremental costs.",
+        "This is a task-correct classifier, not an exact replacement for every native Qwen answer."
+      ],
+      "public_runtime_included": false,
+      "source": {
+        "id": "classifier-acquisition",
+        "source_path": "research/ce/evidence.md",
+        "source_blob": "287528ec73ba7a50604b6ab953e590ac8622f530",
+        "source_commit": "0369e1f0ef446b81e285c0709cc70b0ee4c59c5d",
+        "source_section": "V0.5 · Prospective paired classifier acquisition",
+        "evidence_level": "archived_research_ledger",
+        "raw_receipts_included": false
+      }
+    },
+    {
+      "id": "kv-state-elimination",
+      "subject": "KVE V3.1 on Qwen2.5-0.5B-Instruct BF16",
+      "status": "exact Layer-0 persistent state elimination qualified; practical speed benefit failed",
+      "metrics": {
+        "teacher_forced_calls": 1003,
+        "free_running_calls": 1062,
+        "greedy_trajectories": 24,
+        "persistent_cache_saving_percent_approximate": 4.1,
+        "decode_slowdown_percent_range": [
+          29,
+          30
+        ]
+      },
+      "hardware": "RTX 3080",
+      "runtime": "PyTorch 2.15.0+cu132, Transformers 4.57.6, stock SDPA",
+      "limitations": [
+        "Qualification counts cover both replacement arms.",
+        "Reconstructed dense Layer-0 K/V exists temporarily during a forward call.",
+        "Peak live memory increased in the 1024-token case.",
+        "Later selective-access candidates missed the native precision gate."
+      ],
+      "public_runtime_included": false,
+      "source": {
+        "id": "kv-state-elimination",
+        "source_path": "research/kve/evidence.md",
+        "source_blob": "71bdc8a3252526da1a9dfee6d3a4bcae6c5f3da8",
+        "source_commit": "0369e1f0ef446b81e285c0709cc70b0ee4c59c5d",
+        "source_section": "KVE V3.1 · Exact Layer-0 State Elimination; Lane conclusions through V5.1",
+        "evidence_level": "archived_research_ledger",
+        "raw_receipts_included": false
+      }
+    },
+    {
+      "id": "yolox-s",
+      "subject": "ACE V2.0 YOLOX-S ordered multiscale head replacement",
+      "status": "approximate extraction; competitive quality gate failed; frozen",
+      "metrics": {
+        "locked_coco_images": 1024,
+        "native_ap": 41.94,
+        "ordered_ap": 39.06,
+        "conventional_ap": 39.34,
+        "dense_mac_reduction_percent": 20.35,
+        "active_model_data_reduction_percent": 10.85,
+        "native_forward_nms_p50_ms": 91.98,
+        "ordered_forward_nms_p50_ms": 86,
+        "conventional_forward_nms_p50_ms": 85.89,
+        "native_forward_nms_p95_ms": 97.24,
+        "ordered_forward_nms_p95_ms": 92.31,
+        "conventional_forward_nms_p95_ms": 90.53
+      },
+      "hardware": "AMD Ryzen 9 5900X; four pinned physical cores; FP32; batch one",
+      "limitations": [
+        "Only head towers were replaced; backbone, feature pyramid and learned coefficients remain.",
+        "Matched conventional distillation had better overall and small-object AP at equal active data and dense MACs.",
+        "Timings are warm runs on one CPU session."
+      ],
+      "public_runtime_included": false,
+      "source": {
+        "id": "yolox-s",
+        "source_path": "research/ace/evidence.md",
+        "source_blob": "e56e16a0183f5f9d49d00bd902d452b070abbaf6",
+        "source_commit": "0369e1f0ef446b81e285c0709cc70b0ee4c59c5d",
+        "source_section": "ACE V2.0 · Multiscale detection subsystem; ACE V2.0 · Matched CPU latency",
+        "evidence_level": "archived_research_ledger",
+        "raw_receipts_included": false
+      }
+    },
+    {
+      "id": "olmoe-expert",
+      "subject": "OLMoE-1B-7B-0924 layer 7 expert 43",
+      "status": "expert-output replacement failed; branch parked",
+      "metrics": {
+        "recorded_rows": 4096,
+        "rank64_output_oracle_normalized_error": 0.76014,
+        "allowed_pre_round_error_upper_bound": 0.10432,
+        "restricted_quadratic_slice_dimensions": 8
+      },
+      "limitations": [
+        "Rank obstruction is specific to the tested fixed output-space family and recorded panel.",
+        "Restricted quadratic recovery is not a natural-input expert replacement.",
+        "No general nonlinear program complexity lower bound is claimed."
+      ],
+      "public_runtime_included": false,
+      "source": {
+        "id": "olmoe-expert",
+        "source_path": "research/moe/evidence.md",
+        "source_blob": "7b84c68d3746b368d4149cca5ebcd1fee9f7aa6b",
+        "source_commit": "0369e1f0ef446b81e285c0709cc70b0ee4c59c5d",
+        "source_section": "2026-11-30 — V0.1a Structural Failure Attribution",
+        "evidence_level": "archived_research_ledger",
+        "raw_receipts_included": false
+      }
+    },
+    {
+      "id": "semantic-model-repair",
+      "subject": "Qwen2.5-3B classifier-supervised half-strength repair",
+      "status": "task, preservation and re-extraction gates failed",
+      "metrics": {
+        "fresh_cases": 48,
+        "original_correct": 25,
+        "edited_correct": 17,
+        "edited_literal_letters": 48,
+        "original_literal_letters": 1
+      },
+      "limitations": [
+        "Better response formatting did not improve semantic accuracy.",
+        "The independently qualified CE classifier remains valid."
+      ],
+      "public_runtime_included": false,
+      "source": {
+        "id": "semantic-model-repair",
+        "source_path": "research/smr/evidence.md",
+        "source_blob": "89797fc7fa8bb64c7f9c52e970791fa82ac44a09",
+        "source_commit": "0369e1f0ef446b81e285c0709cc70b0ee4c59c5d",
+        "source_section": "CE V0.4 classifier feedback into Qwen",
+        "evidence_level": "archived_research_ledger",
+        "raw_receipts_included": false
+      }
+    },
+    {
+      "id": "structural-quantization",
+      "subject": "SQ V3.1 finite continuation state across three checkpoints",
+      "status": "Q3 lowest exact tested precision",
+      "metrics": {
+        "frozen_checkpoints": 3,
+        "q3_complete_bundle_bytes": 1173,
+        "q3_exact_cells": 147,
+        "q3_total_cells": 147
+      },
+      "limitations": [
+        "Q2 and ternary tested variants failed the complete finite contract.",
+        "This is not a general language-model quantization result.",
+        "No packed continuation or end-to-end speedup was measured."
+      ],
+      "public_runtime_included": false,
+      "source": {
+        "id": "structural-quantization",
+        "source_path": "research/sq/evidence.md",
+        "source_blob": "5fe309f08915ec4b04aa06cbaf5316e8c69e4b46",
+        "source_commit": "0369e1f0ef446b81e285c0709cc70b0ee4c59c5d",
+        "source_section": "SQ V3.1 · Functional precision floor",
+        "evidence_level": "archived_research_ledger",
+        "raw_receipts_included": false
+      }
+    },
+    {
+      "id": "semantic-interface-extraction",
+      "subject": "ECR key-to-locker applicability metadata",
+      "status": "redundant declaration eliminated in prototype",
+      "metrics": {
+        "route_return_cases": 120,
+        "original_entry_bytes": 191,
+        "reduced_entry_bytes": 165,
+        "charged_loader_bytes": 670,
+        "total_prototype_increase_bytes": 644
+      },
+      "limitations": [
+        "120 cases comprise 96 archived requests plus 24 reordered presentations, not 120 independent worlds.",
+        "No per-request operation or measured latency benefit.",
+        "Existing admission parser and operation semantics remain required."
+      ],
+      "public_runtime_included": false,
+      "source": {
+        "id": "semantic-interface-extraction",
+        "source_path": "research/sie/evidence.md",
+        "source_blob": "52d92f14eefa5564855f63412b98e6e6b391f0c0",
+        "source_commit": "0369e1f0ef446b81e285c0709cc70b0ee4c59c5d",
+        "source_section": "ECR V0.3 key-to-locker applicability",
+        "evidence_level": "archived_research_ledger",
+        "raw_receipts_included": false
+      }
+    }
+  ]
+}
