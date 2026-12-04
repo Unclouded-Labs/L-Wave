@@ -34,7 +34,13 @@ python3 -ISB replay.py "$run/heat.so" interface.json \
 The replay reports exact FP32 word matches and maximum absolute error
 for each case, including ordinary calls and writes to either or both
 terminal codes. `--report-only` allows finite differences. Omitting it
-requires bitwise equality.
+requires bitwise equality. On the [public Clang replay](../../evidence/2026-12-04/heat/public-clang-replay.json),
+the adaptation matched **6,231/6,244** field words across 20 cases. The 13
+differing words occurred in two cases. Maximum absolute error was
+`1.1920928955078125e-7`. The replay measured the differences without an
+approximate pass threshold.
+
+[Download the public heat bundle](https://huggingface.co/Unclouded-Labs/Heat-2Encoder-recovered).
 
 The three little-endian FP32 input buffers are state `[N,100]`, controls
 `[N,4]` and coordinates `[Q]`. The field is FP32 `[N,Q]`.

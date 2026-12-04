@@ -45,7 +45,8 @@ done
 vocabulary and rebuilt image by SHA-256. The OpenAI revision is
 `d05afc436d78f1c48dc0dbf8e5980a9d471f35f6`. The GitHub export contains source
 and manifests. A separately distributed `coefficients.bin` with that hash
-can be used directly for the next step.
+can be used directly for the next step. The pinned image, vocabulary and
+source are available together in the [Hugging Face model bundle](https://huggingface.co/Unclouded-Labs/CLIP-ViT-B-32-recovered).
 
 Build the CPU backend with the runtime environment:
 
@@ -97,7 +98,12 @@ bitwise comparisons and separate CUDA numerical comparisons. CPU bitwise
 claims apply to the pinned runtime and registered panels. On RTX 3080,
 CUDA FP32 prefix and full-text passed 18 cases against both reference devices.
 TF32 failed the same gate. The four-path warm and first-result medians
-are documented with the exact request shapes and boundaries.
+are documented with the exact request shapes and boundaries. The four-path
+CPU comparison also passed its numerical gates. For the public build, the
+rebuilt CPU CLI matched all six archived endpoint digests on the first 1×2
+[smoke request](../../evidence/2026-12-04/clip/public-cpu-smoke.json).
+The public CUDA library compiled. Its device results above come from the
+archived run.
 
 [compare.py](qualification/compare.py) reruns the recorded CUDA numerical
 panel and four-path comparison using the included synthetic timing inputs.

@@ -1,0 +1,27 @@
+{
+  "seed": 130011,
+  "images": 1,
+  "texts": 2,
+  "fp32_endpoint_sha256_in_application_order": [
+    "53baa6e8d319df369e8626a023c657f9fd15b01e54c247f9db63c525a5f17bb2",
+    "096c88f3ea1dd51c4d4d982a3cf83d796bc0cae4bf04366365528a55430c549f",
+    "5a4c762fcf7bce9644304f36da6930867fd16693def17e4c0b675b359b3a5e52",
+    "5ed1f59e9d41bda9d14aa6a58080bd4df3c3dc7356660dc3b853c899705a24c8",
+    "2a6d1f9abfb7468bcd0c2fb43af71c0608832f3d7c364cbb3839573e277a6c83",
+    "2a6d1f9abfb7468bcd0c2fb43af71c0608832f3d7c364cbb3839573e277a6c83"
+  ],
+  "matching_endpoints": 6,
+  "image_sha256": "2ecf0b6478d4850df94db842342c82a12927051d75830d9b73bcdeba2059dd9b",
+  "image_bytes": 605156992,
+  "mkl_library_sha256": {
+    "libmkl_core.so.2": "dd2cdfcb74bcff6a2d9df0edfab2822ebacffb5a326223d4e2299fa439912840",
+    "libmkl_def.so.2": "7443958030423ce859a41a6b0debbc7799e58b8a84a3304141545918d1f81432",
+    "libmkl_intel_lp64.so.2": "ac7c9840b8735282e4781f15272d28b0e494ac56399506993ba30defa24c768d",
+    "libmkl_sequential.so.2": "afdfa0a3d332c2a5beaf1138a303d25cd41e1809102313670a38c7000d5eeda2",
+    "libmkl_vml_def.so.2": "e86422e1f87b7128103732cfffdaa682b9da28f1de76ae78f0a0ef1f8bf2bdbb"
+  },
+  "cpu": "AMD Ryzen 9 5900X",
+  "compiler": "GCC 16.2.1",
+  "python": "3.12.11",
+  "openmp_workers_per_encoder": 6
+}

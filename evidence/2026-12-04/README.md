@@ -53,6 +53,9 @@ device upload where applicable, and output serialization. See the
   residual magnitude corrections and a 3,638,428-byte patch magnitude
   packet. These builds are separate from the benchmark operand image.
 
+The [public CPU smoke receipt](clip/public-cpu-smoke.json) verifies the
+rebuilt image and one archived 1×2 request through the published CLI.
+
 ## Heat
 
 The exact seed-612131 lift is documented in the
@@ -62,4 +65,6 @@ The exact seed-612131 lift is documented in the
 [round-three qualification](heat/round-3-qualification.json) and
 [isolated verdict](heat/isolated.json). The
 [isolated held tape](heat/isolated-tape.json) makes those archived fields
-available for comparison with the public libm adaptation.
+available for comparison with the public libm adaptation. The
+[public Clang replay](heat/public-clang-replay.json) gives the measured
+word differences for that adaptation.
